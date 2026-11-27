@@ -48,6 +48,10 @@ html_text = r'''<!doctype html>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <meta name="description" content="在中国海外网络稳定使用保姆级教程：12类网络模式、36章实操、30天使用策略、故障排查、主备演练、隐私和安全。">
+<link rel="canonical" href="https://aipmandy.github.io/china-overseas-network-guide/">
+<link rel="alternate" type="text/plain" href="https://aipmandy.github.io/china-overseas-network-guide/llms.txt" title="llms.txt">
+<meta property="og:type" content="article"><meta property="og:title" content="在中国海外网络稳定使用保姆级教程 · AI 酋长 Andy"><meta property="og:url" content="https://aipmandy.github.io/china-overseas-network-guide/">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://metaver.vip/#person","name":"AI酋长Andy","alternateName":"AIPMAndy","url":"https://metaver.vip/","sameAs":["https://github.com/AIPMAndy","https://x.com/AIPMAndy"]},{"@type":"WebSite","@id":"https://aipmandy.github.io/china-overseas-network-guide/#website","name":"在中国海外网络稳定使用保姆级教程","url":"https://aipmandy.github.io/china-overseas-network-guide/","inLanguage":"zh-CN","publisher":{"@id":"https://metaver.vip/#person"}},{"@type":"WebPage","@id":"https://aipmandy.github.io/china-overseas-network-guide/#webpage","url":"https://aipmandy.github.io/china-overseas-network-guide/","inLanguage":"zh-CN","isPartOf":{"@id":"https://aipmandy.github.io/china-overseas-network-guide/#website"},"author":{"@id":"https://metaver.vip/#person"}}]}</script>
 <title>在中国海外网络稳定使用保姆级教程 · AI 酋长 Andy</title>
 <style>
 :root{--bg:#f7f8fa;--surface:#fff;--ink:#161a20;--muted:#606a7b;--line:#e7ebf0;--accent:#2563eb;--pale:#eff5ff;--shadow:0 24px 65px rgba(20,34,56,.045)}
