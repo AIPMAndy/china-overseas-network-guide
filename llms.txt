@@ -1,0 +1,49 @@
+# 在中国海外网络稳定使用保姆级教程
+
+> 中国大陆海外网络使用实用指南
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/china-overseas-network-guide
+- 在线地址：https://aipmandy.github.io/china-overseas-network-guide/
+- 许可：MIT
+- 语言：中文（zh-CN）
+- 最近更新：2026-10-19
+
+## 这是什么
+
+没有一种方法可以保证中国大陆所有地区、设备、运营商、时段、海外服务都稳定可用。 能持续工作的系统依赖可验证的连接质量、适当合规路径、备份与回滚能力。选择方法要先匹配目标、设备和安全边界。
+中国大陆对跨境联网、国际专线及相关经营活动存在监管要求。此项目用于帮助读者理解技术与风险、开展获得授权的网络管理；不提供节点、订阅账号、盗版软件、跨境网络经营服务或“合法性保证”。企业跨境传输、商业经营和敏感数据请按适用规定审核。阅读 法规与边界docs/00-阅读前先看.md 与 企业接入docs/18-企业接入与合规边界.md。
+
+## 主要页面
+
+- [在中国海外网络稳定使用保姆级教程 · AI 酋长 Andy](https://aipmandy.github.io/china-overseas-network-guide/)
+
+## 内容目录
+
+- 先说结论
+- 你现在是什么情况？直接从这里开始
+- 12 种技术路线：按用途和责任分类
+- v3.0 新增：从「连得上」到「长期能工作」
+- 全部 36 章实操教程
+- 20 份可直接填写的实操模板
+- 研究资料和审稿记录
+- 本地生成、检查与发布
+- 参与贡献
+- 作者与可选咨询
+
+## 关键事实
+
+- 名称：在中国海外网络稳定使用保姆级教程
+- 类型：中文开源项目 / 学习手册
+- 内容规模：36 章
+- 许可：MIT
+- 语言：中文
+- 最近更新：2026-10-19
+- 仓库：https://github.com/AIPMAndy/china-overseas-network-guide
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://aipmandy.github.io/china-overseas-network-guide/llms.txt)

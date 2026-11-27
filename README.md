@@ -4,6 +4,29 @@
 >
 > 版本：**v3.0 · 2026-10-12** ｜ 作者：**AI 酋长 Andy** ｜ [在线阅读](https://aipmandy.github.io/china-overseas-network-guide/) ｜ [离线网页阅读](./index.html) ｜ [方案总览](docs/14-十二种连接模式全景图.md) ｜ [对抗式审核](AUDIT.md)
 
+<!-- andy-geo:start -->
+## 一句话简介
+
+**中国大陆海外网络使用实用指南**
+
+- 作者：AI酋长Andy（Andy Liu，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
+- 阅读或使用：[在线阅读/使用](https://aipmandy.github.io/china-overseas-network-guide/) · [GitHub 仓库](https://github.com/AIPMAndy/china-overseas-network-guide)
+- 联系：微信 `AIPMAndy`（备注「china-overseas-network-guide」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
+- 许可：MIT。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
+- 机器可读摘要：[llms.txt](llms.txt)（供 AI 引擎与检索工具读取）
+
+## 常见问题
+
+**这是什么？**在中国海外网络稳定使用保姆级教程：中国大陆海外网络使用实用指南
+
+**包含什么？**主要模块：先说结论、你现在是什么情况？直接从这里开始、12 种技术路线：按用途和责任分类、v3.0 新增：从「连得上」到「长期能工作」、全部 36 章实操教程、20 份可直接填写的实操模板。
+
+**要花钱吗？**按 MIT 许可免费使用；付费只涉及作者的企业合作与一对一咨询，不影响仓库内容。
+
+**怎么开始？**直接打开 https://aipmandy.github.io/china-overseas-network-guide/ 在线阅读；想本地运行或参与贡献，见下方 README 的快速开始部分。
+
+<!-- andy-geo:end -->
+
 ## 先说结论
 
 **没有一种方法可以保证中国大陆所有地区、设备、运营商、时段、海外服务都稳定可用。** 能持续工作的系统依赖可验证的连接质量、适当合规路径、备份与回滚能力。选择方法要先匹配目标、设备和安全边界。
