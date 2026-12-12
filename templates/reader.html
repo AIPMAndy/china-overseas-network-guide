@@ -105,6 +105,31 @@ footer{font-size:14px;border-top:1px solid var(--line);padding:24px 0 80px}
   .site-nav{padding-block:9px}
   .navlink{font-size:14px}
 }
+#itinerary{display:flex;align-items:center;gap:4px 14px;flex-wrap:wrap;background:#1a3543;color:white;border-radius:12px;padding:10px 16px;margin:2px 0 16px;scroll-margin-top:78px}
+#itinerary[hidden]{display:none}
+#itinerary:not([hidden])~.chapter:target{scroll-margin-top:146px}
+@media(max-width:780px){#itinerary:not([hidden])~.chapter:target{scroll-margin-top:192px}}
+#route-step{font-size:14px;color:#ffccaa;font-weight:600}
+#next-stop{display:inline-flex;align-items:center;min-height:44px;color:white;font-weight:600;font-size:15px}
+#copy-route{margin-left:auto;min-height:44px;background:#fbc19b;color:#1b303a;border:0;font-weight:650}
+#itinerary :focus-visible{outline-color:#ffda90}
+.chapter a[href="https://x.com/AIPMAndy"]{white-space:nowrap}
+@media(max-width:600px){#route-step{width:100%}#next-stop{flex:1 1 108px}#copy-route{padding-inline:10px}}
+#inquiry{--brief-accent:#1a4556;--brief-bg:#f4f0e8;margin:12px 0 16px;max-width:100%;min-width:0;border:0;padding:0;color:inherit;letter-spacing:normal;font:inherit;text-align:left;box-shadow:none;background:transparent}
+#inquiry>summary{font-family:inherit;font-size:14px;line-height:1.55;font-weight:600;padding:11px 4px;scroll-margin-block:142px;min-height:44px;list-style:revert;cursor:pointer;display:list-item;overflow-wrap:anywhere;text-wrap:pretty}
+#inquiry>summary::after{content:none}
+#inquiry>summary::marker{color:currentColor}
+#inquiry .brief-body{background:var(--brief-bg);color:#1b292b;padding:clamp(14px,2vw,22px);border-radius:12px;max-width:680px;border-left:4px solid var(--brief-accent)}
+#inquiry .brief-body p,#inquiry label,#inquiry #brief-status{font-size:14px;line-height:1.6;color:inherit;margin:0;max-width:100%;font-weight:400}
+#inquiry label{display:block;margin:14px 0 6px;font-weight:650}
+#inquiry textarea{font:inherit;font-size:16px;line-height:1.55;background:#fff;color:#1b292b;display:block;box-sizing:border-box;width:100%;min-width:0;border:1px solid #778782;padding:10px 12px;border-radius:7px;resize:vertical;margin:0 0 10px;min-height:12em;scroll-margin-block:142px}
+#inquiry .brief-actions{display:flex;align-items:center;flex-wrap:wrap;gap:6px 16px;margin-top:14px}
+#inquiry .brief-actions :is(a,button){font:inherit;font-weight:600;font-size:14px;line-height:1.4;display:inline-flex;align-items:center;min-height:44px;cursor:pointer}
+#inquiry .brief-actions a{color:var(--brief-accent);text-decoration:underline;text-underline-offset:3px}
+#inquiry .brief-actions button{border:0;background:var(--brief-accent);color:white;padding:9px 14px;border-radius:8px}
+#inquiry #brief-status:not(:empty){margin-top:8px}
+#inquiry .brief-body :focus-visible{outline:3px solid #135d9b;outline-offset:3px}
+@media print{#inquiry{display:none}}
 </style>
 <meta property="og:site_name" content="china-overseas-network-guide">
 <meta property="og:description" content="按设备、用途、预算和稳定性阅读跨境网络手册。36 章原文与英文摘要，支持离线阅读。">
@@ -151,8 +176,26 @@ footer{font-size:14px;border-top:1px solid var(--line);padding:24px 0 80px}
       <button class="share-link" data-share>本章链接</button>
     </div>
     <div id="empty" hidden><p role="status">没有找到相关章节。换个关键词，或按 Esc 清空搜索。</p><button type="button" id="clear-search">清除搜索</button></div>
+    <div id="itinerary" hidden>
+      <span id="route-step" role="status"></span>
+      <a id="next-stop" href="#chapter-01">下一站 →</a>
+      <button type="button" id="copy-route" data-share>复制路线</button>
+    </div>
     __CHAPTERS__
-    <nav id="pager"><a id="prev" href="#chapter-00">← 上一章</a><a id="next" href="#chapter-01">下一章 →</a></nav>
+    <nav id="pager"><a id="prev" href="#chapter-00">← 上一章</a><a id="next" href="#chapter-01">下一章 →</a></nav><details id="inquiry">
+  <summary>咨询提纲 · 整理跨地区团队协作问题</summary>
+  <div class="brief-body">
+    <p>如需 AI 工作流咨询，可先与 Andy 确认目标、交付和费用。使用本站无需咨询。</p>
+    <label for="brief-draft">编辑咨询提纲</label>
+    <textarea id="brief-draft" rows="6" maxlength="900" autocomplete="off" spellcheck="false" aria-describedby="brief-note"></textarea>
+    <p id="brief-note">只在本页编辑。请勿填入密码、地址或内部资料。复制后可自行发给微信 AIPMAndy。</p>
+    <div class="brief-actions">
+      <button type="button" id="copy-brief">复制提纲</button>
+      <a id="consult-scope" href="https://www.a6no1.cn/contact" target="_blank" rel="noopener noreferrer">查看咨询流程 ↗</a>
+    </div>
+    <div id="brief-status" role="status"></div>
+  </div>
+</details>
   </main>
 </div>
 <footer>Andy · MIT &nbsp; <span class="idcopy"><span>微信 <b id="contact-id">AIPMAndy</b></span> <button type="button" data-andy aria-label="复制微信号 AIPMAndy">复制</button></span> <a href="https://metaver.vip/">个人官网</a> <a href="https://www.a6no1.cn/">公司官网</a> <a href="https://x.com/AIPMAndy" target="_blank" rel="noopener noreferrer">X @AIPMAndy</a><span>按需咨询，阅读免费。</span></footer>
@@ -162,6 +205,14 @@ footer{font-size:14px;border-top:1px solid var(--line);padding:24px 0 80px}
 (() => {
   const key = 'china-overseas-network-guide:language';
   const words = {
+  "咨询提纲 · 整理跨地区团队协作问题": "Brief · Plan a distributed team workflow",
+  "如需 AI 工作流咨询，可先与 Andy 确认目标、交付和费用。使用本站无需咨询。": "For optional AI workflow consulting, agree on goals, deliverables and fees with Andy first. The site is free to use.",
+  "编辑咨询提纲": "Edit your brief",
+  "只在本页编辑。请勿填入密码、地址或内部资料。复制后可自行发给微信 AIPMAndy。": "Edited only on this page. Omit passwords, addresses and internal data. Copy and send it yourself to AIPMAndy on WeChat.",
+  "复制提纲": "Copy brief",
+  "查看咨询流程 ↗": "How consultations work ↗",
+  "复制路线": "Copy route",
+  "下一站 →": "Next stop →",
   "微信": "WeChat",
   "微信 AIPMAndy": "WeChat AIPMAndy",
   "微信号": "WeChat ID",
@@ -396,6 +447,7 @@ footer{font-size:14px;border-top:1px solid var(--line);padding:24px 0 80px}
     const en = document.documentElement.lang === 'en';
     try {
       await navigator.clipboard.writeText(text);
+      if (!contact) document.dispatchEvent(new Event('freekit:copied'));
       message.textContent = contact ? (en ? 'WeChat ID copied' : '已复制微信号 AIPMAndy') : (en ? 'Link copied' : '已复制链接');
       timer = setTimeout(() => message.replaceChildren(), 2400);
     } catch {
@@ -432,13 +484,39 @@ footer{font-size:14px;border-top:1px solid var(--line);padding:24px 0 80px}
   let current = Math.max(0,list.findIndex(el => '#'+el.id === location.hash));
   let continuous = false;
   let results = list;
+  const routeKeys = ['start','work','review'];
+  let routeActive = false;
+  function showItinerary() {
+    const selected = routes.find(item => item.ariaPressed === 'true');
+    const route = selected.dataset.route;
+    const stops = [...$('route-'+route).querySelectorAll('a')];
+    const i = stops.findIndex(link => link.hash === '#' + list[current].id);
+    const visible = routeActive && i >= 0 && results.length > 0;
+    $('itinerary').hidden = !visible;
+    if (!visible) return;
+    const name = selected.textContent.trim();
+    const label = name + ' · ' + (i + 1) + ' / ' + stops.length;
+    if ($('route-step').textContent !== label) $('route-step').textContent = label;
+    const next = stops[(i+1)%stops.length];
+    $('next-stop').href = next.hash;
+    const en = document.documentElement.lang === 'en';
+    const text = (i === stops.length - 1 ? (en ? 'Start again' : '回到首站') :
+      (en ? 'Next' : '下一站')) + ' · ' + next.querySelector('span').textContent.trim() + ' →';
+    if ($('next-stop').textContent !== text) $('next-stop').textContent = text;
+    const url = new URL(base);
+    url.searchParams.set('route',routeKeys[route]);
+    url.hash = list[current].id;
+    $('copy-route').dataset.share = url.href;
+  }
   function selectRoute(button) {
+    routeActive = true;
     const id = button.dataset.route;
     for (const item of routes) {
       item.setAttribute('aria-pressed',String(item === button));
       $('route-'+item.dataset.route).hidden = item !== button;
     }
     document.querySelector('.map').dataset.routeMap = id;
+    showItinerary();
   }
   routes.forEach(button => button.addEventListener('click',()=>selectRoute(button)));
   function highlight(index) {
@@ -447,7 +525,8 @@ footer{font-size:14px;border-top:1px solid var(--line);padding:24px 0 80px}
       if (i === index) el.setAttribute('aria-current','location');
       else el.removeAttribute('aria-current');
     });
-    document.querySelector('[data-share]').dataset.share = base + '#' + list[index].id;
+    document.querySelector('.actions [data-share]').dataset.share = base + '#' + list[index].id;
+    showItinerary();
   }
   function render() {
     const query = $('search').value.trim().toLowerCase();
@@ -486,7 +565,7 @@ footer{font-size:14px;border-top:1px solid var(--line);padding:24px 0 80px}
     if (!results.includes(list[index])) $('search').value = '';
     current = index;
     render();
-    list[index].scrollIntoView({block:'start'});
+    ($('itinerary').hidden ? list[index] : $('itinerary')).scrollIntoView({block:'start'});
     list[index].focus({preventScroll:true});
   }
   function clearSearch() {
@@ -512,6 +591,7 @@ footer{font-size:14px;border-top:1px solid var(--line);padding:24px 0 80px}
     const index = list.findIndex(el => '#' + el.id === link.hash);
     if (index < 0) return;
     event.preventDefault();
+    if (link.closest('.stops')) routeActive = true;
     if (location.hash !== link.hash) history.pushState(null,'',link.hash);
     navigate(index);
   });
@@ -524,9 +604,77 @@ footer{font-size:14px;border-top:1px solid var(--line);padding:24px 0 80px}
   });
   $('top').onclick = () => scrollTo({top:0});
   window.addEventListener('scroll',progress,{passive:true});
+  document.addEventListener('languagechange',showItinerary);
+  const sharedRoute = routeKeys.indexOf(new URLSearchParams(location.search).get('route'));
+  if (sharedRoute >= 0) selectRoute(routes[sharedRoute]);
   render();
   if (location.hash.startsWith('#chapter-')) navigate(current);
 })();
 
 
+</script><script>
+// Only coarse, in-page actions. No requests, persistent identifiers or user text.
+(() => {
+  const form = document.getElementById('inquiry');
+  if (!form) return;
+  const lang = () => document.documentElement.lang === 'en';
+  const fromShare = new URLSearchParams(location.search).has('route');
+  const source = fromShare ? 'shared-link' : !document.referrer ? 'direct' :
+    document.referrer.startsWith(location.origin + '/') ? 'same-site' : 'referral';
+  function step(event) {
+    document.dispatchEvent(new CustomEvent('freekit:step', {
+      detail: { product: 'china-overseas-network-guide', event, source, language: lang() ? 'en' : 'zh' }
+    }));
+  }
+  step('view');
+  let activated = false;
+  function activate(event) {
+    if (activated || !event.isTrusted || !event.target.closest('.stops a,#next-stop,.navlink')) return;
+    if (event.type === 'click' && event.target.matches('input,select')) return;
+    if (event.target.matches('input,select') && !event.target.validity.valid) return;
+    activated = true;
+    step('activate');
+  }
+  document.addEventListener('click', activate);
+  document.addEventListener('submit', activate);
+  document.addEventListener('change', activate);
+  document.addEventListener('freekit:copied', () => step('share_copy'));
+  const draft = document.getElementById('brief-draft');
+  const note = document.getElementById('brief-status');
+  const contact = document.getElementById('consult-scope');
+  let edited = false;
+  draft.addEventListener('input', () => { edited = true; note.textContent = ''; });
+  const meta = [...document.querySelectorAll('meta[name="description"],meta[property="og:description"],meta[name="twitter:description"]')].map(el => [el,el.content]);
+  function translate() {
+    if (!edited) draft.value = lang()
+      ? 'Network field guide\n1. My role and stage\n2. Objective and deadline\n3. Current obstacle (e.g. aligning AI practices across offices)\n4. Preferred support (one session or follow-up)'
+      : 'Network field guide\n1. 我的角色和阶段\n2. 目标和时间范围\n3. 卡点（例如多地团队如何统一 AI 协作规范）\n4. 希望单次咨询还是分阶段陪跑';
+    note.textContent = '';
+    for (const [el, original] of meta) el.content = lang() ? 'Choose a three-stop reading route and share your place. Includes English summaries and 36 chapters in Chinese.' : original;
+    const ogTitle = document.querySelector('meta[property="og:title"]');
+    if (ogTitle) ogTitle.content = document.title;
+    const ogLocale = document.querySelector('meta[property="og:locale"]');
+    if (ogLocale) ogLocale.content = lang() ? 'en_US' : 'zh_CN';
+  }
+  translate();
+  document.addEventListener('languagechange', translate);
+  form.addEventListener('toggle', () => { if (form.open) step('brief_open'); });
+  contact.addEventListener('click', () => step('consult_info'));
+  document.getElementById('copy-brief').addEventListener('click', async () => {
+    if (!draft.value.trim()) {
+      note.textContent = lang() ? 'Add a goal before copying.' : '请先写下目标。';
+      draft.focus();
+      return;
+    }
+    try {
+      await navigator.clipboard.writeText(draft.value.trim());
+      note.textContent = lang() ? 'Copied. Nothing was sent.' : '提纲已复制，尚未发送。';
+      step('brief_copy');
+    } catch {
+      draft.focus();
+      draft.select();
+      note.textContent = lang() ? 'Copy the selected text manually.' : '请手动复制已选中的提纲。';
+    }
+  });
+})();
 </script></body></html>
