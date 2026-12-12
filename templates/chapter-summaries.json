@@ -1,0 +1,150 @@
+{
+  "README.md": [
+    "Guide overview",
+    "Start with the constraints of your workplace, device and budget. The manual covers twelve connection options, six use cases and a 30-day review plan."
+  ],
+  "00-阅读前先看.md": [
+    "Before you begin",
+    "Record your actual work needs, applicable rules, data sensitivity and authorizations. Confirm the permitted scope before selecting an option."
+  ],
+  "01-从零选方案.md": [
+    "Compare options",
+    "List required services, budget and support needs. Use a short trial and record the exit terms before choosing an annual plan."
+  ],
+  "02-Outline图形化自建.md": [
+    "Outline Manager",
+    "A review of prerequisites, management responsibilities and acceptance checks for the official Manager workflow."
+  ],
+  "03-AmneziaVPN图形化自建.md": [
+    "AmneziaVPN",
+    "Review the graphical workflow, service ownership and maintenance responsibilities before evaluating this option."
+  ],
+  "04-电脑端配置.md": [
+    "Desktop devices",
+    "Find the desktop checklist for macOS, Windows and Linux. Record the initial state and confirm the outcome in the applications you use."
+  ],
+  "05-手机与平板配置.md": [
+    "Phones and tablets",
+    "Compare platform-specific considerations for iPhone, iPad and Android. Document differences between Wi-Fi and mobile data."
+  ],
+  "06-如何判定稳定.md": [
+    "Stability metrics",
+    "Define what counts as success for a real task and record repeated observations. A peak speed result alone cannot describe reliability."
+  ],
+  "07-故障排查树.md": [
+    "Troubleshooting index",
+    "Organize observations by symptom, scope and time. Record what changed and keep a known working state available."
+  ],
+  "08-安全与隐私.md": [
+    "Privacy and safety",
+    "Review what information each service handles, who has access and which sensitive data should stay off the service."
+  ],
+  "09-费用与预算.md": [
+    "Total cost",
+    "Account for introductory and renewal rates, traffic limits, support and cancellation costs."
+  ],
+  "10-七天验收计划.md": [
+    "Seven-day review",
+    "Use a week of representative tasks to record availability, interruptions, support responses and recovery time."
+  ],
+  "11-技术原理与常见问题.md": [
+    "Network fundamentals",
+    "A glossary of concepts behind connectivity and application behavior. Use it to interpret the rest of the manual."
+  ],
+  "12-进阶客户端与分流.md": [
+    "Advanced clients",
+    "A reference for client terminology, compatibility and configuration boundaries."
+  ],
+  "13-业务账号安全.md": [
+    "Business accounts",
+    "Keep service permissions, account management and network availability as separate items in your review."
+  ],
+  "14-十二种连接模式全景图.md": [
+    "Twelve connection models",
+    "Compare categories by access requirements, responsible operators, ongoing maintenance and business fit."
+  ],
+  "15-商业VPN与机场订阅.md": [
+    "Commercial subscriptions",
+    "Review the provider, service terms, trial period and cancellation policy before committing to a subscription."
+  ],
+  "16-自建协议选型与Xray-Hysteria.md": [
+    "Protocol overview",
+    "Compare technical prerequisites, compatibility and operational responsibility for the listed protocols."
+  ],
+  "17-海外SIM-eSIM与国际漫游.md": [
+    "SIMs, eSIMs and roaming",
+    "Check destination coverage, available data, renewal terms and the cost of international roaming."
+  ],
+  "18-企业接入与合规边界.md": [
+    "Enterprise access",
+    "Review managed enterprise connectivity options with your IT and compliance teams. Confirm which devices and data flows are approved."
+  ],
+  "19-组网家庭出口远程工作站.md": [
+    "Private networks and workstations",
+    "Compare private networking and hosted workstations by device ownership, administration and availability."
+  ],
+  "20-Tor-WARP-DNS-与浏览器边界.md": [
+    "Scope and limitations",
+    "Review which problems the listed services address and which assumptions about identity or privacy remain unsupported."
+  ],
+  "21-五分钟场景化故障树.md": [
+    "Symptom index",
+    "Use the symptom list to locate the relevant chapter and record the context of an interruption."
+  ],
+  "22-稳定性SLO与主备演练.md": [
+    "Reliability objectives",
+    "Define a seven-day target, count interruptions and document recovery. Compare results to the original objective."
+  ],
+  "23-对抗式审核与版本治理.md": [
+    "Review methods",
+    "Check a proposed plan from the perspectives of a beginner, engineer, security reviewer and fact checker."
+  ],
+  "24-30分钟启动与一天工作流.md": [
+    "First day",
+    "Use the opening checklist to define the work session, verify approved tools and record the day’s outcome."
+  ],
+  "25-六种网络使用配置画像.md": [
+    "Six usage profiles",
+    "Select a profile matching your devices and tasks, then document its assumptions and exceptions."
+  ],
+  "26-Mac-Windows-终端-IDE-Docker.md": [
+    "Developer workspace",
+    "Separate desktop, editor, terminal and container observations. Note tool versions and project constraints."
+  ],
+  "27-iPhone-iPad-安卓与热点.md": [
+    "Mobile workflows",
+    "Compare phone, tablet, hotspot and roaming scenarios. Record carrier limits and handoff issues."
+  ],
+  "28-主备线路与故障独立性.md": [
+    "Fallback planning",
+    "Identify dependencies shared by primary and backup options. Define responsibilities and recovery goals."
+  ],
+  "29-分流-DNS-IPv6-策略设计.md": [
+    "Routing concepts",
+    "Read the terminology for local networks, name resolution and address families before discussing changes with an administrator."
+  ],
+  "30-服务商采购与费用策略.md": [
+    "Buying and exit terms",
+    "Compare trial rules, total cost, vendor support and the steps required to cancel a plan."
+  ],
+  "31-账号数据隐私隔离策略.md": [
+    "Account and data boundaries",
+    "List accounts, payment information and customer data separately and follow the access policy for each."
+  ],
+  "32-监控SLO月度复盘.md": [
+    "Monthly review",
+    "Track availability and changes against your original targets. Record incidents and assign follow-up actions."
+  ],
+  "33-十个真实可复现排障剧本.md": [
+    "Ten incident examples",
+    "Use the case index to compare symptoms, impact and outcomes with your own notes."
+  ],
+  "34-30天落地迭代计划.md": [
+    "Thirty-day plan",
+    "Set milestones for evaluation, a supervised trial, acceptance, review and an exit decision."
+  ],
+  "35-常见误区证据与边界.md": [
+    "Common misconceptions",
+    "Review the difference between speed, stability, privacy, account access and compliance."
+  ]
+}
