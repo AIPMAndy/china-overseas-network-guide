@@ -2,7 +2,7 @@
 
 > 一个普通人也能照着做的海外网络接入工程手册：**12 类网络模式、36 篇教程、6 种场景策略、主备故障演练、7 天实测与 30 天执行计划**。
 >
-> 版本：**v3.0 · 2026-10-12** ｜ 作者：**AI 酋长 Andy** ｜ [在线阅读](https://aipmandy.github.io/china-overseas-network-guide/) ｜ [离线网页阅读](./index.html) ｜ [方案总览](docs/14-十二种连接模式全景图.md) ｜ [对抗式审核](AUDIT.md)
+> 版本：**v3.0 · 2026-10-12** ｜ 作者：**AI酋长Andy** ｜ [在线阅读](https://aipmandy.github.io/china-overseas-network-guide/) ｜ [离线网页阅读](./index.html) ｜ [方案总览](docs/14-十二种连接模式全景图.md) ｜ [对抗式审核](AUDIT.md)
 
 <!-- andy-geo:start -->
 ## 一句话简介
@@ -143,10 +143,14 @@ python3 tools/slo_report.py templates/七天测量表.csv   # 填写测量表后
 
 ## 参与贡献
 
-欢迎补充**可复现、经脱敏、带具体日期、设备和运营商**的经验。不能提交可用订阅、账号、密钥、真实服务器 IP、第三方客户信息，也不能把推广帖伪装为中立实测。参阅 [CONTRIBUTING.md](CONTRIBUTING.md)。MIT License。作者：**AI 酋长 Andy**。
+欢迎补充**可复现、经脱敏、带具体日期、设备和运营商**的经验。不能提交可用订阅、账号、密钥、真实服务器 IP、第三方客户信息，也不能把推广帖伪装为中立实测。参阅 [CONTRIBUTING.md](CONTRIBUTING.md)。MIT License。作者：**AI酋长Andy**。
 
 ## 作者与可选咨询
 
 微信：**AIPMAndy** · [个人官网](https://metaver.vip/) · [GitHub 项目](https://github.com/AIPMAndy/china-overseas-network-guide)
 
 如果你需要求职、职业发展或 AI 应用方面的咨询，可以添加微信并简单说明当前情况与具体问题。咨询是可选的，不影响免费阅读；不提供节点、订阅、跨境网络经营服务或合法性保证。
+
+---
+
+微信：`AIPMAndy` · 公司官网：[www.a6no1.cn](https://www.a6no1.cn/) · 个人官网：[metaver.vip](https://metaver.vip/)
