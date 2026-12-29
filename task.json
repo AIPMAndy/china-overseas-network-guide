@@ -1,0 +1,62 @@
+{
+  "product": "china-overseas-network-guide",
+  "kind": "read-only example",
+  "canonical": "https://aipmandy.github.io/china-overseas-network-guide/",
+  "answerUrl": "https://aipmandy.github.io/china-overseas-network-guide/#office-reading",
+  "exampleUrl": "https://aipmandy.github.io/china-overseas-network-guide/?route=work#chapter-05",
+  "question": {
+    "zh-CN": "日常办公应该从哪三章开始？",
+    "en": "Which three chapters should I read for everyday work?"
+  },
+  "answer": {
+    "zh-CN": "按「日常办公」路线读第 04 章设备选择、第 18 章企业办公、第 25 章使用画像。第 04 章是这条路线的第一站。",
+    "en": "Follow Work from chapter 04 on devices to chapter 18 on enterprise use and chapter 25 on usage profiles. Start with chapter 04."
+  },
+  "input": {
+    "route": "work",
+    "fragment": "chapter-05"
+  },
+  "expected": {
+    "step": 1,
+    "total": 3,
+    "chapters": [
+      "04",
+      "18",
+      "25"
+    ],
+    "anchors": [
+      "chapter-05",
+      "chapter-19",
+      "chapter-26"
+    ]
+  },
+  "limitations": {
+    "zh-CN": "全书导读占用第一个页面锚点，因此第 04 章的网址以 #chapter-05 结尾。正文为中文，附英文摘要。",
+    "en": "The introduction takes the first anchor, so chapter 04 ends in #chapter-05. The full text is in Chinese with English summaries."
+  },
+  "errors": [
+    {
+      "when": "unknown route or chapter",
+      "recovery": {
+        "zh-CN": "清空搜索，从目录选择第 04 章。",
+        "en": "Clear search and choose chapter 04 in Contents."
+      }
+    },
+    {
+      "when": "no JavaScript",
+      "recovery": {
+        "zh-CN": "使用下列三个章节锚点。",
+        "en": "Use the three direct chapter anchors below."
+      }
+    }
+  ],
+  "next": {
+    "zh-CN": "用「下一站」继续阅读。此路线只定位文章，不会运行检测或更改网络设置。",
+    "en": "Choose Next to keep reading. This route only opens chapters and never runs tests or changes network settings."
+  },
+  "sources": [
+    "https://aipmandy.github.io/china-overseas-network-guide/#chapter-05",
+    "https://aipmandy.github.io/china-overseas-network-guide/#chapter-19",
+    "https://aipmandy.github.io/china-overseas-network-guide/#chapter-26"
+  ]
+}

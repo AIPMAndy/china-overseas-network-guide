@@ -1,4 +1,4 @@
-# 在中国海外网络稳定使用保姆级教程
+# 跨境网络使用手册
 
 > 中国大陆海外网络使用实用指南
 
@@ -6,17 +6,31 @@
 - 开源仓库：https://github.com/AIPMAndy/china-overseas-network-guide
 - 在线地址：https://aipmandy.github.io/china-overseas-network-guide/
 - 许可：MIT
-- 语言：中文（zh-CN）
-- 最近更新：2026-10-19
+- 语言：中文原文，英文摘要和界面
+
+## 日常办公应该从哪三章开始？
+
+按「日常办公」路线读第 04 章设备选择、第 18 章企业办公、第 25 章使用画像。第 04 章是这条路线的第一站。全书导读占用第一个页面锚点，因此第 04 章的网址以 #chapter-05 结尾。正文为中文，附英文摘要。
+
+- [打开只读示例](https://aipmandy.github.io/china-overseas-network-guide/?route=work#chapter-05) · [输入、预期输出与错误处理 JSON](https://aipmandy.github.io/china-overseas-network-guide/task.json)
+- [页面原文](https://aipmandy.github.io/china-overseas-network-guide/#office-reading) · [第 04 章](https://aipmandy.github.io/china-overseas-network-guide/#chapter-05)
+- 章节编号与锚点相差一位。英文视图仅含章节摘要。路线参数失效时，直接使用目录内的章节链接。
+- 用「下一站」继续阅读。此路线只定位文章，不会运行检测或更改网络设置。
+
+### Which three chapters should I read for everyday work?
+
+Follow Work from chapter 04 on devices to chapter 18 on enterprise use and chapter 25 on usage profiles. Start with chapter 04. The introduction takes the first anchor, so chapter 04 ends in #chapter-05. The full text is in Chinese with English summaries. Choose Next to keep reading. This route only opens chapters and never runs tests or changes network settings.
+
+[Read-only example](https://aipmandy.github.io/china-overseas-network-guide/?route=work#chapter-05) · [Inputs, expected results and recovery](https://aipmandy.github.io/china-overseas-network-guide/task.json)
 
 ## 这是什么
 
 没有一种方法可以保证中国大陆所有地区、设备、运营商、时段、海外服务都稳定可用。 能持续工作的系统依赖可验证的连接质量、适当合规路径、备份与回滚能力。选择方法要先匹配目标、设备和安全边界。
-中国大陆对跨境联网、国际专线及相关经营活动存在监管要求。此项目用于帮助读者理解技术与风险、开展获得授权的网络管理；不提供节点、订阅账号、盗版软件、跨境网络经营服务或“合法性保证”。企业跨境传输、商业经营和敏感数据请按适用规定审核。阅读 法规与边界docs/00-阅读前先看.md 与 企业接入docs/18-企业接入与合规边界.md。
+中国大陆对跨境联网、国际专线及相关经营活动存在监管要求。此项目用于帮助读者理解技术与风险、开展获得授权的网络管理；不提供节点、订阅账号、盗版软件、跨境网络经营服务或“合法性保证”。企业跨境传输、商业经营和敏感数据请按适用规定审核。阅读[阅读前提](https://aipmandy.github.io/china-overseas-network-guide/#chapter-01)与[企业办公](https://aipmandy.github.io/china-overseas-network-guide/#chapter-19)。
 
 ## 主要页面
 
-- [在中国海外网络稳定使用保姆级教程 · AI酋长Andy](https://aipmandy.github.io/china-overseas-network-guide/)
+- [跨境网络使用手册 · AI酋长Andy](https://aipmandy.github.io/china-overseas-network-guide/)
 
 ## 内容目录
 
@@ -33,12 +47,10 @@
 
 ## 关键事实
 
-- 名称：在中国海外网络稳定使用保姆级教程
-- 类型：中文开源项目 / 学习手册
+- 名称：跨境网络使用手册
+- 类型：开源项目 / 学习手册
 - 内容规模：36 章
 - 许可：MIT
-- 语言：中文
-- 最近更新：2026-10-19
 - 仓库：https://github.com/AIPMAndy/china-overseas-network-guide
 
 ## 相关链接

@@ -21,10 +21,21 @@ chapters = [ROOT / "README.md"] + chapters
 # 重定向各个 MD 里的相对链接，使 index.html 内可以跳到对应章节。
 labels = {p.name: f"chapter-{i:02d}" for i, p in enumerate(chapters)}
 summaries = json.loads((ROOT / 'templates/chapter-summaries.json').read_text(encoding='utf-8'))
+html_text = (ROOT / 'templates/reader.html').read_text(encoding='utf-8')
+footer = html_text.partition("<footer>")[2].partition("</footer>")[0]
 sections = []
 navs = []
 for i, path in enumerate(chapters):
     content = path.read_text(encoding="utf-8")
+    # The README has a repository-only signature. Keep the site's existing footer once.
+    if i == 0:
+        body, _, tail = content.rpartition("\n---\n")
+        signature = re.fullmatch(
+            r"微信：`([^`]+)` · 公司官网：\[[^\]]+\]\((https://[^)]+)\) · 个人官网：\[[^\]]+\]\((https://[^)]+)\)",
+            tail.strip(),
+        )
+        if body and signature and all(value in footer for value in signature.groups()):
+            content = body
     title_match = re.search(r"^#\s+(.+)$", content, re.M)
     title = (title_match.group(1) if title_match else path.stem).strip()
     content = re.sub(r'<!--\s*andy-[\w:-]+\s*-->', '', content)
@@ -57,7 +68,6 @@ for i, path in enumerate(chapters):
     )
     navs.append(f'<a class="navlink" href="#chapter-{i:02d}"><span class="navnum">{label if i else "•"}</span><span>{html.escape(short)}</span></a>')
 
-html_text = (ROOT / 'templates/reader.html').read_text(encoding='utf-8')
 html_text = html_text.replace("__NAV__", "\n".join(navs)).replace("__CHAPTERS__", "\n".join(sections))
 (ROOT / "index.html").write_text(html_text, encoding="utf-8")
 print("index.html generated, chapters:", len(chapters), "bytes:", len(html_text.encode("utf-8")))
