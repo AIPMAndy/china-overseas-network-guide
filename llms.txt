@@ -16,7 +16,7 @@
 
 ## 主要页面
 
-- [在中国海外网络稳定使用保姆级教程 · AI 酋长 Andy](https://aipmandy.github.io/china-overseas-network-guide/)
+- [在中国海外网络稳定使用保姆级教程 · AI酋长Andy](https://aipmandy.github.io/china-overseas-network-guide/)
 
 ## 内容目录
 
